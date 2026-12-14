@@ -2,6 +2,10 @@ name: iOS compatibility checks
 
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
 
 permissions:
   contents: read
@@ -13,7 +17,6 @@ concurrency:
 jobs:
   compatibility:
     name: ${{ matrix.family }} / iOS ${{ matrix.ios }}
-    if: github.actor == 'michaelmoskie' && github.triggering_actor == 'michaelmoskie' && github.ref == 'refs/heads/release/0.1.2-12'
     runs-on: macos-15
     timeout-minutes: 90
     strategy:
