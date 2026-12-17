@@ -407,8 +407,8 @@
 "The number of songs in this album is unknown. Everything the server finds for this album will be added to your library." = "Die Anzahl der Songs in diesem Album ist unbekannt. Alles, das der Server für dieses Album findet, wird deiner Bibliothek hinzugefügt.";
 "This adds %lld songs from this album to your server library." = "Das fügt %lld Songs dieses Albums der Bibliothek hinzu.";
 "Add %@ to this device" = "Füge %@ diesem Gerät hinzu";
-"Add Missing Songs to Library" = "Fehlende Songs der Bibliothek hinzufügen";
-"Add Selected to Library" = "Ausgewählte der Bibliothek hinzufügen";
+"Add Missing Songs to Library (%lld)" = "Fehlende Songs der Bibliothek hinzufügen (%lld)";
+"Add Selected to Library (%lld)" = "Ausgewählte der Bibliothek hinzufügen (%lld)";
 "Add Songs to Device" = "Songs dem Gerät hinzufügen";
 "Add a supported link to add it to your Library." = "Trage einen unterstützten Link ein, um die Songs deiner Bibliothek hinzuzufügen.";
 "Add these songs to this device for offline playback?" = "Diese Songs dem Gerät zur Offlinewiedergabe hinzufügen?";

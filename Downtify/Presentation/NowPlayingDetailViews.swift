@@ -282,10 +282,13 @@ struct NowPlayingAlbumPage: View {
                     return song
                 }
                 if !missing.isEmpty {
-                    Button(String(localized: "Add Missing Songs to Library"), systemImage: "plus.circle") {
+                    BatchLibraryAddButton(
+                        title: BatchLibraryAddLabel.missingSongs(count: missing.count),
+                        systemImage: "plus.circle"
+                    ) {
                         Task { await serverDownloads.requestBatch(songs: missing) }
                     }
-                    .buttonStyle(.bordered)
+                    .accessibilityIdentifier("nowPlaying.addMissingSongs")
                 }
                 catalogStatus(hasRows: !rows.isEmpty)
                 ForEach(Array(rows.enumerated()), id: \.element.id) { index, row in

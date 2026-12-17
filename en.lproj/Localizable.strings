@@ -408,8 +408,8 @@
 "The number of songs in this album is unknown. Everything the server finds for this album will be added to your library." = "The number of songs in this album is unknown. Everything the server finds for this album will be added to your library.";
 "This adds %lld songs from this album to your server library." = "This adds %lld songs from this album to your server library.";
 "Add %@ to this device" = "Add %@ to this device";
-"Add Missing Songs to Library" = "Add Missing Songs to Library";
-"Add Selected to Library" = "Add Selected to Library";
+"Add Missing Songs to Library (%lld)" = "Add Missing Songs to Library (%lld)";
+"Add Selected to Library (%lld)" = "Add Selected to Library (%lld)";
 "Add Songs to Device" = "Add Songs to Device";
 "Add a supported link to add it to your Library." = "Add a supported link to add it to your Library.";
 "Add these songs to this device for offline playback?" = "Add these songs to this device for offline playback?";

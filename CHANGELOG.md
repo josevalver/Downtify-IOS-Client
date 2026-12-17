@@ -4,6 +4,11 @@ Historical record of Downtify iOS releases (version 0.1.2), newest first. Each b
 
 Builds 0.1.2-7 and earlier predate the curated release notes; their entries are reconstructed from git history.
 
+## 0.1.2 (22) — 2026-12-17
+
+Changes:
+- Show the missing-song count on "Add Missing Songs to Library" buttons and the selected count on "Add Selected to Library" (#136)
+
 ## 0.1.2 (21) — 2026-12-12
 
 Release notes:

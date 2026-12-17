@@ -250,6 +250,19 @@ final class MediaActionTests: XCTestCase {
         let confirmation = try XCTUnwrap(AlbumAddConfirmation.make(albumTitle: "Zebra Album", trackCount: nil))
         XCTAssertTrue(confirmation.title.contains("Zebra Album"), confirmation.title)
     }
+
+    // MARK: - Batch library-add labels
+
+    func testBatchAddMissingSongsLabelIncludesCount() {
+        XCTAssertEqual(BatchLibraryAddLabel.missingSongs(count: 12), "Add Missing Songs to Library (12)")
+        XCTAssertEqual(BatchLibraryAddLabel.missingSongs(count: 1), "Add Missing Songs to Library (1)")
+        XCTAssertEqual(BatchLibraryAddLabel.missingSongs(count: 500), "Add Missing Songs to Library (500)")
+    }
+
+    func testBatchAddSelectedSongsLabelIncludesCount() {
+        XCTAssertEqual(BatchLibraryAddLabel.selectedSongs(count: 3), "Add Selected to Library (3)")
+        XCTAssertEqual(BatchLibraryAddLabel.selectedSongs(count: 1), "Add Selected to Library (1)")
+    }
 }
 
 final class NowPlayingActionTests: XCTestCase {

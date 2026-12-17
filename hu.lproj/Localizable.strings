@@ -408,8 +408,8 @@
 "The number of songs in this album is unknown. Everything the server finds for this album will be added to your library." = "Az album dalainak száma ismeretlen. A szerver által erre az albumra talált minden elem hozzáadódik a könyvtárhoz.";
 "This adds %lld songs from this album to your server library." = "Ez %lld dalt ad hozzá ebből az albumból a szerveres könyvtárhoz.";
 "Add %@ to this device" = "%@ hozzáadása ehhez az eszközhöz";
-"Add Missing Songs to Library" = "Hiányzó dalok hozzáadása a könyvtárhoz";
-"Add Selected to Library" = "Kijelöltek hozzáadása a könyvtárhoz";
+"Add Missing Songs to Library (%lld)" = "Hiányzó dalok hozzáadása a könyvtárhoz (%lld)";
+"Add Selected to Library (%lld)" = "Kijelöltek hozzáadása a könyvtárhoz (%lld)";
 "Add Songs to Device" = "Dalok hozzáadása az eszközhöz";
 "Add a supported link to add it to your Library." = "Illessz be egy támogatott hivatkozást, hogy hozzáadhasd a könyvtáradhoz.";
 "Add these songs to this device for offline playback?" = "Hozzáadod ezeket a dalokat ehhez az eszközhöz offline lejátszáshoz?";

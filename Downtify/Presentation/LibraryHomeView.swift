@@ -1967,9 +1967,13 @@ private struct ArtistCatalogAlbumView: View {
             if !isLoading && error == nil && songs.isEmpty { Text("No songs found.").foregroundStyle(.secondary) }
             let missing = songs.filter(canRequest)
             if !missing.isEmpty {
-                Button(String(localized: "Add Missing Songs to Library"), systemImage: "plus.circle") {
+                BatchLibraryAddButton(
+                    title: BatchLibraryAddLabel.missingSongs(count: missing.count),
+                    systemImage: "plus.circle"
+                ) {
                     Task { await serverDownloads.requestBatch(songs: missing) }
                 }
+                .accessibilityIdentifier("artistCatalog.addMissingSongs")
             }
             ForEach(songs) { song in
                 VStack(alignment: .leading) {

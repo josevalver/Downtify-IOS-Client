@@ -408,8 +408,8 @@
 "The number of songs in this album is unknown. Everything the server finds for this album will be added to your library." = "Броят песни в този албум е неизвестен. Всичко, което сървърът намери за този албум, ще бъде добавено към библиотеката ви.";
 "This adds %lld songs from this album to your server library." = "Това добавя %lld песни от този албум към библиотеката ви на сървъра.";
 "Add %@ to this device" = "Добавяне на %@ към това устройство";
-"Add Missing Songs to Library" = "Добавяне на липсващите песни в библиотеката";
-"Add Selected to Library" = "Добавяне на избраните в библиотеката";
+"Add Missing Songs to Library (%lld)" = "Добавяне на липсващите песни в библиотеката (%lld)";
+"Add Selected to Library (%lld)" = "Добавяне на избраните в библиотеката (%lld)";
 "Add Songs to Device" = "Добавяне на песни към устройството";
 "Add a supported link to add it to your Library." = "Добавете поддържана връзка, за да я добавите във вашата библиотека.";
 "Add these songs to this device for offline playback?" = "Да се добавят ли тези песни към това устройство за офлайн слушане?";

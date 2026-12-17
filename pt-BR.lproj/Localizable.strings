@@ -408,8 +408,8 @@
 "The number of songs in this album is unknown. Everything the server finds for this album will be added to your library." = "O número de músicas deste álbum é desconhecido. Tudo o que o servidor encontrar para este álbum será adicionado à sua biblioteca.";
 "This adds %lld songs from this album to your server library." = "Isso adiciona %lld músicas deste álbum à sua biblioteca no servidor.";
 "Add %@ to this device" = "Adicionar %@ a este dispositivo";
-"Add Missing Songs to Library" = "Adicionar músicas ausentes à biblioteca";
-"Add Selected to Library" = "Adicionar selecionados à biblioteca";
+"Add Missing Songs to Library (%lld)" = "Adicionar músicas ausentes à biblioteca (%lld)";
+"Add Selected to Library (%lld)" = "Adicionar selecionados à biblioteca (%lld)";
 "Add Songs to Device" = "Adicionar músicas ao dispositivo";
 "Add a supported link to add it to your Library." = "Adicione um link compatível para incluí-lo na sua biblioteca.";
 "Add these songs to this device for offline playback?" = "Adicionar estas músicas a este dispositivo para ouvir offline?";

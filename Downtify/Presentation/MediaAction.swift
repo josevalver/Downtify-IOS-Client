@@ -186,6 +186,42 @@ struct MediaActionButton: View {
     }
 }
 
+// MARK: - Batch library-add button
+
+/// Localized titles for batch library-add buttons, including a count suffix.
+enum BatchLibraryAddLabel {
+    static func missingSongs(count: Int) -> String {
+        String(localized: "Add Missing Songs to Library (\(Int(count)))")
+    }
+
+    static func selectedSongs(count: Int) -> String {
+        String(localized: "Add Selected to Library (\(Int(count)))")
+    }
+}
+
+/// Capsule button used for batch library-add actions.
+struct BatchLibraryAddButton: View {
+    let title: String
+    let systemImage: String
+    let action: () -> Void
+
+    var body: some View {
+        Button(action: action) {
+            Label {
+                Text(verbatim: title)
+            } icon: {
+                Image(systemName: systemImage)
+            }
+            .font(.subheadline.weight(.semibold))
+            .padding(.horizontal, 16)
+            .frame(minHeight: 36)
+            .overlay(Capsule().strokeBorder(DowntifyStyle.secondaryText, lineWidth: 1))
+        }
+        .buttonStyle(.plain)
+        .frame(minHeight: DowntifyStyle.minimumControlSize)
+    }
+}
+
 extension ServerDownloadActionState {
     /// The library-button state for a catalog row: a row that resolves to a library track is in the library.
     static func catalogRow(server: ServerDownloadActionState, inLibrary: Bool) -> ServerDownloadActionState {

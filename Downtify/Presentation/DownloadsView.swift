@@ -497,13 +497,15 @@ struct DownloadsView: View {
                         }
                     }
                     if selectedCatalogSongs.count > 1 {
-                        Button(String(localized: "Add Selected to Library"), systemImage: "plus.circle") {
-                            let selected = songs.filter { selectedCatalogSongs.contains($0.id) && canRequest(rowState($0)) }
+                        let selected = songs.filter { selectedCatalogSongs.contains($0.id) && canRequest(rowState($0)) }
+                        BatchLibraryAddButton(
+                            title: BatchLibraryAddLabel.selectedSongs(count: selected.count),
+                            systemImage: "plus.circle"
+                        ) {
                             Task { await serverDownloads.requestBatch(songs: selected) }
                         }
-                        .disabled(catalog.isLibraryOnly != false || !songs.contains {
-                            selectedCatalogSongs.contains($0.id) && canRequest(rowState($0))
-                        })
+                        .disabled(catalog.isLibraryOnly != false || selected.isEmpty)
+                        .accessibilityIdentifier("downloads.addSelected")
                     }
                 }
                 ForEach(catalogAlbums) { album in

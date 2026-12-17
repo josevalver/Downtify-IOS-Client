@@ -408,8 +408,8 @@
 "The number of songs in this album is unknown. Everything the server finds for this album will be added to your library." = "Bu albümdeki şarkı sayısı bilinmiyor. Sunucunun bu albüm için bulduğu her şey kitaplığınıza eklenecek.";
 "This adds %lld songs from this album to your server library." = "Bu, bu albümden sunucu kitaplığınıza %lld şarkı ekler.";
 "Add %@ to this device" = "%@ öğesini bu cihaza ekle";
-"Add Missing Songs to Library" = "Eksik şarkıları kitaplığa ekle";
-"Add Selected to Library" = "Seçilenleri kitaplığa ekle";
+"Add Missing Songs to Library (%lld)" = "Eksik şarkıları kitaplığa ekle (%lld)";
+"Add Selected to Library (%lld)" = "Seçilenleri kitaplığa ekle (%lld)";
 "Add Songs to Device" = "Şarkıları cihaza ekle";
 "Add a supported link to add it to your Library." = "Kitaplığınıza eklemek için desteklenen bir bağlantı ekleyin.";
 "Add these songs to this device for offline playback?" = "Bu şarkılar çevrimdışı oynatmak için bu cihaza eklensin mi?";
